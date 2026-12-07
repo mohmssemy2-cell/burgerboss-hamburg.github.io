@@ -1,0 +1,10 @@
+# Dependabot (MZT-SDS): تحديثات أسبوعية، والـ minor/patch متجمعين في PR واحد لكل نظام.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule: { interval: "monthly" }
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
